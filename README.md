@@ -71,6 +71,7 @@ Currently: apprenticeship as *Fachinformatiker Anwendungsentwicklung* (until 02/
 | [MyVerein](https://myverein.lpj.app) | All-in-one management tool for clubs | Next.js, React Native, Hono, PostgreSQL |
 | [MyCouple](https://mycouple.lpj.app) | All-in-one app for couples | Next.js, React Native, TypeScript |
 | [MyHome](https://myhome.lpj.app) | Home management for families, flatmates and couples: calendars, tasks, documents, communication | Next.js, React Native, Node.js |
+| [MyFamilyVault](https://myfamilyvault.lpj.app)| Free family tree editor for web and mobile | Next.js React Native TypeScript IndexedDB |
 | [MyCollection](https://my-collection.space) | Digitally record and organize physical collections, for almost any hobby | Next.js, IndexedDB |
 | [GymGATE](https://gymgate.lpj.app) | Training platform with workout creation, tracking, social features and statistics | React Native, Node.js |
 | [NumisLib](https://numislib.com) | Open-source numismatic database: website, SQLite download and NPM package | Next.js, SQLite |
